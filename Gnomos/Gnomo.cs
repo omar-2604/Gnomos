@@ -10,5 +10,7 @@ namespace Gnomos
     {
         protected string nombre;
         protected string color;
+        protected int vida;
+
     }
 }
